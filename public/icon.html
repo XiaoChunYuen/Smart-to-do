@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { margin: 0; display: flex; align-items: center; justify-content: center; background: transparent; }
+    .icon {
+      width: 256px;
+      height: 256px;
+      background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%);
+      border-radius: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 32px rgba(59, 130, 246, 0.4);
+    }
+    .check {
+      width: 120px;
+      height: 120px;
+      border: 16px solid white;
+      border-radius: 24px;
+      position: relative;
+    }
+    .check::after {
+      content: '';
+      position: absolute;
+      left: 30px;
+      top: 10px;
+      width: 40px;
+      height: 70px;
+      border: solid white;
+      border-width: 0 16px 16px 0;
+      transform: rotate(45deg);
+    }
+  </style>
+</head>
+<body>
+  <div class="icon">
+    <div class="check"></div>
+  </div>
+</body>
+</html>
